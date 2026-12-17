@@ -1,0 +1,36 @@
+# 变更状态：phase1-bff-ai-modes
+change: phase1-bff-ai-modes
+scenario: 复杂需求
+level: 复杂
+phase: 澄清
+status: 进行中
+next: 请用户确认澄清总结（proposal.md）；确认后进入 dev-spec 起草规格与设计
+tasks:
+  total: 0
+  done: 0
+created: 2026-12-18
+updated: 2026-12-18 07:05
+priority: P0
+creator: cursor-agent
+workspace:
+  path: /agent/repos/chinese_learning
+  branch: cursor/install-system-skills-harness-0afc
+  base: main
+  integration: ""
+blocked_by: ""
+verification:
+  result: 未做
+  report: verification.md
+review:
+  kind: 未做
+  result: 未做
+  report: review.md
+skipped: []
+agents: []
+approvals: []
+execution:
+  mode: 子代理
+  chosen_by: 项目默认
+  at: 2026-12-18 07:05
+  note: 沿用 .dev/config.yaml execution.default；澄清留在当前会话
+pr: https://github.com/wmenjoy/chinese_learning/pull/1
