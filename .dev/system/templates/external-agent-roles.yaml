@@ -1,0 +1,99 @@
+# 外部 CLI 执行引擎的阶段/档位路由（声明式，可手改）。system-v30。
+# 【三层边界】
+#   1) 内容层：agents/*.md 内部角色（职责与视角）——绝不与本文件混放
+#   2) 注册层：本文件 tools: + 内置适配器 = 系统支持的 CLI 引擎清单
+#   3) 实证层：~/.dev-system/external-agents-state.json = 本机 verified 可用池
+# 由 /dev-agents setup 首次生成；install / refresh / probe 绝不会覆盖；仅 setup --force 先备份再写。
+# model 留空 = 跟随该 CLI 默认最新模型。最终兜底 host_subagent。
+# 项目级覆盖：<项目>/.dev/config.yaml 的 routing: 小节（可设 enabled: false）。
+
+version: 2
+stale_after_days: 30
+
+external_routing:
+  enabled: false
+  max_parallel_workers: 4
+  max_retries_per_task: 3
+  features:
+    dynamic_tiers: true
+    auto_escalation: true
+    drift_hints: true
+
+tiers:
+  light:
+    primary:
+      tool: host_subagent
+      model: ""
+    fallback:
+      tool: host_subagent
+      model: ""
+  standard:
+    primary:
+      tool: host_subagent
+      model: ""
+    fallback:
+      tool: host_subagent
+      model: ""
+  deep:
+    primary:
+      tool: host_subagent
+      model: ""
+    fallback:
+      tool: host_subagent
+      model: ""
+
+stages:
+  planning:
+    min_tier: standard
+    primary:
+      tool: host_subagent
+      model: ""
+    fallback:
+      tool: host_subagent
+      model: ""
+  research:
+    min_tier: light
+    primary:
+      tool: host_subagent
+      model: ""
+    fallback:
+      tool: host_subagent
+      model: ""
+  implement:
+    min_tier: light
+    primary:
+      tool: host_subagent
+      model: ""
+    fallback:
+      tool: host_subagent
+      model: ""
+  debug:
+    min_tier: standard
+    primary:
+      tool: host_subagent
+      model: ""
+    fallback:
+      tool: host_subagent
+      model: ""
+  verify:
+    min_tier: light
+    primary:
+      tool: host_subagent
+      model: ""
+    fallback:
+      tool: host_subagent
+      model: ""
+  review:
+    min_tier: standard
+    prefer_cross_family: true
+    primary:
+      tool: host_subagent
+      model: ""
+    fallback:
+      tool: host_subagent
+      model: ""
+
+domains: {}
+# 示例（按需启用）：product-ui / security / ops-release / docs
+
+tools: {}

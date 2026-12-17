@@ -1,0 +1,4 @@
+# 代码仓库根目录的 .dev-link.yaml（只用于多仓库）
+planning: <规划仓地址或本地路径>
+local_dev: <本仓库是否有自己的 .dev/ | 无>
+references: []   # 需要时以只读方式引用规划仓中的规格，例如 [.dev/specs/<能力>/spec.md]

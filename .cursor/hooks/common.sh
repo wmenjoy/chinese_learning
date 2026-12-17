@@ -1,0 +1,1 @@
+../../.dev/system/harness/hooks/guard/common.sh

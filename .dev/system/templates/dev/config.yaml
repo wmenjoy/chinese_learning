@@ -1,0 +1,106 @@
+# .dev/config.yaml：项目背景、规则和清单
+version: 1
+layout: <单仓库 | 单仓库多包 | 多仓库>
+context: |
+  <项目背景：技术栈、用途、团队约定的概要。没有依据的内容不写。>
+rules:
+  proposal: []
+  specs: []
+  design: []
+  tasks: []
+packages: []        # 单仓库多包：[{name: <包名>, path: <相对路径>}]
+repositories: []    # 多仓库：[{name: <仓库名>, path: <相对路径>, role: <角色>, url: <地址，可选>}]，只记录单个仓库里查不到的信息
+paths: {}           # 仅当用户决定沿用其他工具的原目录时，记录实际位置，例如 knowledge: <原目录>
+knowledge:
+  review_every: <每多少次归档变更后核对一次经验库，默认 10>
+  confirm_shared: true   # 影响团队共同约定的写回，是否先请用户确认
+wiki: <是否启用 | 未启用>
+imported_from: []   # dev-import 导入过的来源，例如 [{source: openspec/, at: <日期>}]
+
+# 可选（system-v17）：项目默认的执行方式、审查深度和沉默模式。由 /dev-init 写入实际值，不留占位文字；没有这一段时，需要选择时再按 harness/manager.md 询问。
+# 已有项目补齐文件时不覆盖已有的 config.yaml。
+# default：当前会话 | 子代理 | 多个代理 | 外部工具。保守默认：当前工具能起子代理时为子代理，否则为当前会话；不把外部工具设为默认。
+# external：仅当 default 为外部工具且用户指定了工具时写工具名，否则不写这一项。
+# system-v23：这里只记偏好（工具名），例如这个项目希望外部研究或审查用 codex。工具在本机的实际路径记在本机清单 ~/.dev-system/external-agents.yaml，不写进项目配置。
+# review_depth：按级别 | 一个审查者 | 两个审查者。silent：true | false，默认 false。
+# execution:
+#   default: 子代理
+#   review_depth: 按级别
+#   silent: false
+
+# 可选（system-v24）：会话拆分与自动接力。由 /dev-init 写入实际值，不留占位文字。
+# split：auto | always | never。auto 时：轻量不拆；中等默认不拆（长上下文或 model_tier 为 weak 时拆）；复杂默认拆。
+# model_tier：strong | weak | unknown。弱模型由用户或初始化时声明，不每次猜测。
+# relay：auto | manual。auto 且存在终端接力器时全自动拉起下一任会话；对话宿主降级为输出一句启动语。
+# system-v27：中等、复杂级默认在澄清确认后交接给新的管理会话（用户明确拒绝时留在当前会话）；split: always 表示计划确认后再交接一次；never 表示不自动交接。
+# rotate_transcript_kb：会话开始钩子拿到 transcript_path 时，会话日志达到多少 KB 就在恢复线索中提示管理者轮换，默认 300。
+# sessions:
+#   split: auto
+#   model_tier: unknown
+#   relay: auto
+#   rotate_transcript_kb: 300
+
+# 可选（system-v25）：运行时护栏。由 install.py --with-guards 写入钩子；本段控制行为。
+# mode：observe（只记警告，默认）| block（拦截危险操作）。解析失败时按模式安全处理，不卡死会话。
+# rules：可按需关闭单项。key_files 为相对路径 glob，保护关键文件不被误改。
+# guard:
+#   mode: observe
+#   rules:
+#     block-prompt-secrets: true
+#     block-dangerous-commands: true
+#     block-read-write-secrets: true
+#     block-edit-key-files: true
+#   key_files:
+#     - .dev/config.yaml
+#     - .github/workflows/**
+#     - Dockerfile
+#     - docker-compose*.yml
+
+# 可选（system-v25）：工单跟踪（本地自建 GitLab 等）。凭证与实例地址绝不写在本文件。
+# provider：gitlab | none。mcp_server_name：宿主 MCP 配置中的服务器名。
+# label_prefix：标签状态机前缀，默认 dev。fallback：glab | none。
+# issue_tracker:
+#   provider: gitlab
+#   mcp_server_name: gitlab
+#   label_prefix: dev
+#   fallback: glab
+
+# 可选（system-v26）：本项目依赖的资产包名称列表（实际安装仍在本机 ~/.dev-system/packs/）。
+# packs:
+#   - my-team-templates
+#   - frontend-skills
+
+
+# 可选（system-v27）：完成门槛。阈值属于项目，不写死在体系里；未配置则不强制。
+# quality_gates:
+#   commands:
+#     build: "go build ./..."          # 或 npm run build / cargo build / mvn -q -DskipTests package
+#     lint: "go vet ./..."             # 或 ruff check . / eslint .
+#     typecheck: "tsc --noEmit"       # 可选
+#     test: "go test ./..."            # 或 pytest / npm test / cargo test
+#   scope:
+#     enabled: true
+#   coverage:
+#     enabled: true
+#     format: auto                      # auto | go | lcov | cobertura
+#     report: coverage.out              # Go: coverprofile；JS/TS/Rust: lcov.info；Python/Java: coverage.xml
+#     threshold: 0.8                    # 改动行覆盖率下限（0~1）；不设则只报告不判定
+#     exclude:
+#       - "*_test.go"
+#       - "**/vendor/**"
+#       - "**/node_modules/**"
+#       - "**/*_generated.*"
+#       - "**/migrations/**"
+#   # 示例：Python
+#   # coverage: {enabled: true, format: cobertura, report: coverage.xml, threshold: 0.8}
+#   # 示例：Node (lcov)
+#   # coverage: {enabled: true, format: lcov, report: coverage/lcov.info, threshold: 0.8}
+#   # 示例：Rust (lcov via tarpaulin/llvm-cov)
+#   # coverage: {enabled: true, format: lcov, report: lcov.info, threshold: 0.8}
+#   hidden_tests:
+#     enabled: false                    # true 时需设置环境变量 DEV_HIDDEN_TESTS_DIR（仓库外）
+#     command: null                     # 由独立验证者/CI 执行；只报告通过/失败数与失败编号
+#
+# 可选（system-v27）：过程留痕。auto=中等/复杂开启、轻量关闭；on/off 可覆盖。
+# observability:
+#   events: auto

@@ -1,0 +1,49 @@
+// dev-system guard plugin for OpenCode v2：tool.execute.before 调用 scripts/guard.py
+import { Plugin } from "@opencode/plugin"
+import { spawnSync } from "node:child_process"
+import { existsSync } from "node:fs"
+import { dirname, join } from "node:path"
+import { fileURLToPath } from "node:url"
+import { homedir } from "node:os"
+
+function findGuard() {
+  const here = dirname(fileURLToPath(import.meta.url))
+  const cands = [
+    join(here, "../../../scripts/guard.py"),
+    join(here, "../../scripts/guard.py"),
+  ]
+  let d = here
+  for (let i = 0; i < 8; i++) {
+    cands.push(join(d, ".dev/system/scripts/guard.py"))
+    const parent = dirname(d)
+    if (parent === d) break
+    d = parent
+  }
+  cands.push(join(homedir(), ".dev-system/scripts/guard.py"))
+  for (const c of cands) if (existsSync(c)) return c
+  return null
+}
+
+export default Plugin.define({
+  id: "dev-system-guard",
+  async setup(ctx) {
+    await ctx.tool.hook("execute.before", (event) => {
+      const script = findGuard()
+      if (!script) return
+      const payload = {
+        hook_event_name: "PreToolUse",
+        tool_name: event.tool,
+        tool_input: event.input || {},
+      }
+      const py = process.platform === "win32" ? "python" : "python3"
+      const r = spawnSync(py, [script, "--stdin-json", "--host", "opencode", "--event", "PreToolUse"], {
+        input: JSON.stringify(payload),
+        encoding: "utf-8",
+        timeout: 15000,
+      })
+      if (r.status === 2) {
+        throw new Error((r.stderr || r.stdout || "blocked by dev-guard").trim())
+      }
+    })
+  },
+})

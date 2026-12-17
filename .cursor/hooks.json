@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "hooks": {
+    "preToolUse": [
+      {
+        "command": "bash \"$(git rev-parse --show-toplevel 2>/dev/null || pwd)/.cursor/hooks/cursor-pretool.sh\"",
+        "matcher": "Shell|Write|Delete|Task"
+      }
+    ],
+    "beforeSubmitPrompt": [
+      {
+        "command": "bash \"$(git rev-parse --show-toplevel 2>/dev/null || pwd)/.cursor/hooks/cursor-prompt.sh\""
+      }
+    ]
+  }
+}
