@@ -1,0 +1,44 @@
+# 变更状态：phase1-bff-ai-modes
+change: phase1-bff-ai-modes
+scenario: 复杂需求
+level: 复杂
+phase: 澄清
+status: 进行中
+next: 目标+内容已确认；工程/世界架构推荐方案已写入 proposal 与 store docs/world-architecture-scheme.md（账本先行+薄竖切+BFF）；待用户确认理解一致后进入 dev-spec；整份清楚程度门槛未满足前不进入实现
+tasks:
+  total: 0
+  done: 0
+created: 2026-12-18
+updated: 2026-12-18 12:10
+priority: P0
+creator: cursor-agent
+workspace:
+  path: /agent/repos/chinese_learning
+  branch: cursor/install-system-skills-harness-0afc
+  base: main
+  integration: ""
+blocked_by: ""
+verification:
+  result: 未做
+  report: verification.md
+review:
+  kind: 未做
+  result: 未做
+  report: review.md
+skipped: []
+agents: []
+approvals:
+  - what: 澄清确认（仅目标批次：目标/非目标·反目标/机制倾向）
+    by: 用户
+    at: 2026-12-18 08:50
+    note: 仅目标批次
+  - what: 澄清确认（仅内容批次：学玩一体、角色扮演探索、孩子自汇总、系统四职责、一花一世界仍有效）
+    by: 用户
+    at: 2026-12-18 08:57
+    note: 仅内容批次；工程批次未确认；整份澄清未完成
+execution:
+  mode: 子代理
+  chosen_by: 项目默认
+  at: 2026-12-18 07:05
+  note: 沿用 .dev/config.yaml execution.default；澄清留在当前会话
+pr: https://github.com/wmenjoy/chinese_learning/pull/1

@@ -1,0 +1,64 @@
+# .dev/config.yaml：项目背景、规则和清单
+version: 1
+layout: 单仓库
+context: |
+  语文学习（chinese-learning）：Vite + React 18 + TypeScript 前端应用。
+  产品定位：AI 驱动的全面语文学习；四类教学模式（互动 / 可视化 / 游戏 / 系统）
+  覆盖识字、拼音、成语、习语/歇后语、诗词、古文、作文，以及字词起源与发展、扩展思维。
+  技术事实（来自 package.json 与仓库现状）：React Router 6、styled-components、
+  hanzi-writer、pinyin-pro；脚本为 pnpm/vite（dev/build/preview）；同时存在
+  pnpm-lock.yaml 与 yarn.lock（已定方向：仅 pnpm）。尚无专用测试脚本。
+  安全约束（已定）：LLM 文本与生图一律经同源 BFF，前端不持明文 API Key；
+  无硬编码 LAN Ollama。
+rules:
+  proposal: []
+  specs: []
+  design: []
+  tasks: []
+packages: []
+repositories: []
+paths: {}
+knowledge:
+  review_every: 10
+  confirm_shared: true
+wiki: 未启用
+imported_from: []
+
+execution:
+  default: 子代理
+  review_depth: 按级别
+  silent: false
+
+sessions:
+  split: auto
+  model_tier: unknown
+  relay: auto
+  rotate_transcript_kb: 300
+
+guard:
+  mode: observe
+  rules:
+    block-prompt-secrets: true
+    block-dangerous-commands: true
+    block-read-write-secrets: true
+    block-edit-key-files: true
+  key_files:
+    - .dev/config.yaml
+    - .env
+    - .env.*
+    - .github/workflows/**
+
+quality_gates:
+  commands:
+    build: "pnpm run build"
+    # lint / typecheck / test：仓库尚无独立脚本；补齐后写入此处
+  scope:
+    enabled: true
+  coverage:
+    enabled: false
+  hidden_tests:
+    enabled: false
+    command: null
+
+observability:
+  events: auto

@@ -1,0 +1,97 @@
+# 本文件是供人和技能参考的模板，其中的 <...> 是占位说明。changes.py new 不复制本模板，而是生成只含已知字段、没有占位文字的 state.yaml；手工新建时也不要留下占位文字。
+# 变更状态文件：.dev/changes/<变更目录名>/state.yaml
+# 目录名：v14 起新建的变更目录是 <YYYY-MM-DD>-<变更名>（创建日期加变更名）；以前的 <变更名> 目录仍然有效，不自动改名。
+change: <变更名>
+scenario: <小改动 | 功能 | 复杂需求 | bug | 重构 | 紧急修复 | 探索 | 其他>
+level: <轻量 | 中等 | 复杂>
+phase: <路由 | 澄清 | 规格 | 计划 | 待确认 | 已确认 | 实现 | 排错 | 验证 | 审查 | 归档 | 写回 | 收尾 | 已完成>
+status: <进行中 | 暂停 | 阻塞 | 已完成 | 已归档>
+next: <下一步要做的事，以及负责的技能>
+approvals:
+  - what: <确认的内容，如“规划总结”>
+    by: <用户>
+    at: <YYYY-MM-DD HH:MM 北京时间>
+    note: <确认后是否有实质修改；有则需要重新确认>
+workspace:
+  path: <工作区路径>
+  branch: <分支>
+  base: <基础分支>
+  integration: <多 Agent 时的集成分支，没有则留空>
+tasks:
+  total: 0
+  done: 0
+blocked_by: <阻塞原因，没有则留空>
+paused:
+  reason: <暂停原因>
+  at_task: <暂停时所在任务>
+verification:
+  result: <未做 | 通过 | 有严重问题>
+  report: verification.md
+# 可选：执行方式（system-v16）。用户为这次变更选定的执行方式，后面同类步骤沿用，不再重复询问。
+# 取值：当前会话 | 子代理 | 多个代理 | 外部工具 | 工作流。用户改了选择时更新。轻量改动留在当前会话，不记录。
+# system-v17：只在本变更确实有选择时写入相应字段，没有的字段不写，不留占位文字。优先级：本次命令指定 > 这里记录的选择 > 项目 .dev/config.yaml 的 execution > 询问一次。
+# execution:
+#   mode: 当前会话
+#   chosen_by: 用户
+#   at: YYYY-MM-DD HH:MM 北京时间
+#   note: 用户在命令中指定，或询问后选择；当时的工具
+#   external: 外部工具名，仅当 mode 为外部工具时写
+#   external_required: true 仅当用户明确要求必须由该外部工具审查时写；外部工具不可用时停下询问，否则降级并记录
+#   review_depth: 一个审查者 | 两个审查者，仅当本变更指定了审查深度时写；没写时按项目默认，再按级别
+#   silent: true 仅当本变更打开沉默模式时写；没写时按项目默认，默认关闭
+#   revisions: 方案审查已修订的轮数，最多 2
+#   fallback: 选定的执行方式不可用而降级时，写原选择、原因和实际使用的方式
+# 可选：多路独立产品研究（system-v23）。只在用户对这个变更做过选择时写入，不留占位文字。写入后同一个变更不再询问。
+# product_research:
+#   mode: 多路 | 一路
+#   lanes: 选了多路时的路数，2 或 3
+#   chosen_by: 用户
+#   at: YYYY-MM-DD HH:MM 北京时间
+#   note: 提出时的建议和理由，或用户要求多路研究
+review:
+  kind: <独立审查 | 作者自查 | 未做>
+  result: <未做 | 通过 | 待处理>
+  report: review.md
+  # 代码审查报告。规划阶段的审查报告另存为 review-requirements.md、review-design.md、review-plan.md，互不覆盖。
+skipped:
+  - <按用户要求或级别豁免跳过的流程步骤>
+agents:
+  - role: <角色>
+    task: <任务编号>
+    workspace: <路径>
+    reported: <是否已汇报>
+updated: <YYYY-MM-DD HH:MM 北京时间>
+# 可选：变更元数据（参考 Trellis task.json 中本体系原先没有的字段）。不需要时不写，不要留占位文字。
+# 分支、基础分支、工作区仍只记在上面的 workspace 中，不在这里重复。
+# priority: <P0 | P1 | P2 | P3，或项目自己的优先级写法>
+# creator: <创建人>
+# assignee: <负责人>
+# created: <YYYY-MM-DD 创建日期；changes.py new 创建时自动写入>
+# completed: <YYYY-MM-DD 完成日期；归档时没有记录则由 changes.py archive 写入归档日期>
+# commit: <相关提交的哈希，多个用逗号分隔>
+# pr: <PR 或合并请求的链接>
+# 可选：父子变更。父变更负责整体需求；子变更可以独立规划、实现、检查和归档。
+# 父子关系不是依赖关系，先后顺序仍写在 tasks.md。不要求每个变更都有子变更。只支持一层。
+# 父子关系以 state.yaml 为唯一权威位置：子变更写 parent，父变更列出 children，值都是对方的目录名。
+# parent: <父变更的目录名>
+# children:
+#   - <子变更的目录名>
+# 可选：接续过的 agent 会话（dev-session 在用户要求记录时写入）。只记在项目的变更目录里，不写到用户主目录。
+# sessions:
+#   - tool: <claude | codex | opencode | pi | agy | deepseek | qoder>
+#     id: <会话 id>
+#     at: <YYYY-MM-DD HH:MM 北京时间>
+
+# 可选（system-v24；system-v27 默认在澄清确认后写入）：会话交接。写交接包时写入；执行管理会话接手并校验通过后可将 status 改为 accepted。
+# handoff:
+#   status: ready
+#   stage: after-clarify   # after-clarify | after-plan | manager-rotation（system-v27；不写时按 after-plan 校验）
+#   to: manager
+#   file: handoff/to-manager.md
+#   seq: 1
+#   at: YYYY-MM-DD HH:MM 北京时间
+
+# 可选（system-v24）：外部审查等待上限（秒）。未写时用默认：单次 180，总计 300。
+# wait:
+#   external_review_sec: 180
+#   external_total_sec: 300

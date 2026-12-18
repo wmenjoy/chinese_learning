@@ -1,0 +1,1261 @@
+{
+  "manifest_version": 2,
+  "system_version": "system-v31",
+  "scope": "project",
+  "tools": [
+    "cursor"
+  ],
+  "files": {
+    ".dev/system/COMPARISON.md": {
+      "sha256": "9bf81662dd90246eaa1a6ed5150db3f3959e9eb702aa20a5c80265e2ebdfaf78",
+      "kind": "体系文件",
+      "tool": "all"
+    },
+    ".dev/system/DESIGN.md": {
+      "sha256": "1cba815394acddc0e505dc74bdffa6122ffb832d9c683550eefd4e5aa703b884",
+      "kind": "体系文件",
+      "tool": "all"
+    },
+    ".dev/system/GUIDE-BEGINNER.md": {
+      "sha256": "217bda2fb21d543bcfd95469a79d4fc1a7101dcc0afd632c116bb45c04de3c28",
+      "kind": "体系文件",
+      "tool": "all"
+    },
+    ".dev/system/INSTALL.md": {
+      "sha256": "2bae886f1003329c49c74b55c4ecb0eef6f59919f8b8e0ce37f49b26f3bbcf33",
+      "kind": "体系文件",
+      "tool": "all"
+    },
+    ".dev/system/README.md": {
+      "sha256": "eff4b9429c32739f002d50df3f83cb77e34d12104b2d154c01e058a9790b051c",
+      "kind": "体系文件",
+      "tool": "all"
+    },
+    ".dev/system/SOURCES.md": {
+      "sha256": "40d639dc1fadcc17263214d5c2282b07c7ac87def1e60e8fa7ebab6273c40e65",
+      "kind": "体系文件",
+      "tool": "all"
+    },
+    ".dev/system/VERSION": {
+      "sha256": "b416da68f9100362d4a7cd0e72f6c4c24358dce688566dfa0f026869d742b938",
+      "kind": "体系文件",
+      "tool": "all"
+    },
+    ".dev/system/agents/architect.md": {
+      "sha256": "fcdc7737e82e24acd65ab8d50f07ccca9f77f63aab5a10fa34fe7e3ffc64290e",
+      "kind": "体系文件",
+      "tool": "all"
+    },
+    ".dev/system/agents/coordinator.md": {
+      "sha256": "9bffbee315bc37eed1464e9fb0a1e4b7b316e25b135dd42c5e56b8bce86c4fe6",
+      "kind": "体系文件",
+      "tool": "all"
+    },
+    ".dev/system/agents/implementer.md": {
+      "sha256": "b65b13909d41028c794a4f6c00eeeec1a1b025685fe86d6b9c12f8b2073d8a21",
+      "kind": "体系文件",
+      "tool": "all"
+    },
+    ".dev/system/agents/merger.md": {
+      "sha256": "4e14594e7b6405ac58d806268517823281f28a633cedc920b056ab20b27273e6",
+      "kind": "体系文件",
+      "tool": "all"
+    },
+    ".dev/system/agents/planner.md": {
+      "sha256": "5b743b19bd78ad5ff7c160ed1a70761fe40828a53344eb37a8a3412f451727ab",
+      "kind": "体系文件",
+      "tool": "all"
+    },
+    ".dev/system/agents/researcher.md": {
+      "sha256": "61aa597dd8944d0d31b142eb138dbca6f88ea7f4c44ce97f3c7598b514696119",
+      "kind": "体系文件",
+      "tool": "all"
+    },
+    ".dev/system/agents/reviewer.md": {
+      "sha256": "9630dfa003fc07084321275db2104ee012c849162a0804ddfe12b140eefd04f2",
+      "kind": "体系文件",
+      "tool": "all"
+    },
+    ".dev/system/agents/verifier.md": {
+      "sha256": "f3c99674898f864025acfe0ea198fe8c259bfbc44a4a2d22d6dd60d7ef66a172",
+      "kind": "体系文件",
+      "tool": "all"
+    },
+    ".dev/system/checklists/archive-and-memory.md": {
+      "sha256": "a7f99a33ffb6375b412974e7a34860fd93edb8705efd1c357cc2aafe4d179611",
+      "kind": "体系文件",
+      "tool": "all"
+    },
+    ".dev/system/checklists/before-dev.md": {
+      "sha256": "40fa086b73295a79586486c3b3b4dd067eb66063e0a545c3ec8104776533a956",
+      "kind": "体系文件",
+      "tool": "all"
+    },
+    ".dev/system/checklists/code-review.md": {
+      "sha256": "2cab30aeed8767725be0d407ac3dfffd558f283623921ce0dd6750329f80f496",
+      "kind": "体系文件",
+      "tool": "all"
+    },
+    ".dev/system/checklists/danger-precheck.md": {
+      "sha256": "ffbe6b392a430bb0aea1ffc41d7ce4a46675ed3517fe16d22135dfa4acb11b41",
+      "kind": "体系文件",
+      "tool": "all"
+    },
+    ".dev/system/checklists/security-review.md": {
+      "sha256": "9406dce497d01c1cdba0a06073f03ecfbb246c3c4052de6fc54cbd23450376a0",
+      "kind": "体系文件",
+      "tool": "all"
+    },
+    ".dev/system/checklists/spec-review.md": {
+      "sha256": "c740b0e06703383534cfae8bdaa5d460e7b11875475cefbd848a5a8cebf73a27",
+      "kind": "体系文件",
+      "tool": "all"
+    },
+    ".dev/system/checklists/tdd.md": {
+      "sha256": "3a06798f1052a4c3cbee6ed2fa9be3e4ed441393d742be1ecc6695e3ce9a1d27",
+      "kind": "体系文件",
+      "tool": "all"
+    },
+    ".dev/system/checklists/verification.md": {
+      "sha256": "472d5256d65438a044db8cd1fbeac354fe051ff337a3cfa2aa901dbdf983b845",
+      "kind": "体系文件",
+      "tool": "all"
+    },
+    ".dev/system/commands/COMMANDS.md": {
+      "sha256": "724f1476e57cbb9bc5936ed9ec73ff11e8bc15f5fe94c583cfde8d5a15d6a898",
+      "kind": "体系文件",
+      "tool": "all"
+    },
+    ".dev/system/commands/dev-agents.md": {
+      "sha256": "eb68bd27491eea02cd0fd1e502fa823f63bfc2a9b1853d53b954e3f171595ca3",
+      "kind": "体系文件",
+      "tool": "all"
+    },
+    ".dev/system/commands/dev-archive.md": {
+      "sha256": "9f17d6809bc3abfb20e8ef6622ba92aedfda49f97aadce5595a7abd83c2c9256",
+      "kind": "体系文件",
+      "tool": "all"
+    },
+    ".dev/system/commands/dev-audit.md": {
+      "sha256": "6ffeb5119fb03e72a2f7ef53575b58c39be31961c059d12dc01bfec48bd7af1f",
+      "kind": "体系文件",
+      "tool": "all"
+    },
+    ".dev/system/commands/dev-clarify.md": {
+      "sha256": "168eedaa3542b1d5f73260c61955b5667b407188e44e0bd3e36c3afe4b93d24a",
+      "kind": "体系文件",
+      "tool": "all"
+    },
+    ".dev/system/commands/dev-continue.md": {
+      "sha256": "656c703abbfa7c86bfcead4ec5c4df8d45e1d6b3d9522f6cd61a6193eb42e0f1",
+      "kind": "体系文件",
+      "tool": "all"
+    },
+    ".dev/system/commands/dev-debug.md": {
+      "sha256": "8190b2b1eaf23f0a4aaf7cb2b27324feb84ae827a897f401b49101ed9d4f28a4",
+      "kind": "体系文件",
+      "tool": "all"
+    },
+    ".dev/system/commands/dev-deps.md": {
+      "sha256": "d77076be09d4b6ed6b48b3f6c4c8a3d62f745dd4cc394b8ecbd4383d3534ddea",
+      "kind": "体系文件",
+      "tool": "all"
+    },
+    ".dev/system/commands/dev-dispatch.md": {
+      "sha256": "b93fd06bd649fd5a1f987e3d104661d9cf33f48ac099db7c10ef7dac0090569f",
+      "kind": "体系文件",
+      "tool": "all"
+    },
+    ".dev/system/commands/dev-docs.md": {
+      "sha256": "87af7873a53e06b777023ea77c2a866dc62d6c5fd1e52b2af1e0312e89283d91",
+      "kind": "体系文件",
+      "tool": "all"
+    },
+    ".dev/system/commands/dev-dump.md": {
+      "sha256": "34808e42b7c535d12259382def8775b16132b26a931157b9d93ed6c894a40eb1",
+      "kind": "体系文件",
+      "tool": "all"
+    },
+    ".dev/system/commands/dev-explore.md": {
+      "sha256": "c43297866f388122d11df3d041178d92e1eca4c0fad0600c7c914e12ef6331f9",
+      "kind": "体系文件",
+      "tool": "all"
+    },
+    ".dev/system/commands/dev-extract.md": {
+      "sha256": "57dee0e42ab1b6079ae216d1bd77aa615b2e53541e66c6a3707c44ff8250560a",
+      "kind": "体系文件",
+      "tool": "all"
+    },
+    ".dev/system/commands/dev-finish.md": {
+      "sha256": "dcfecef6ed0569f7fe6960382f309c7fb9ec1c4127cb00597f7a6f2fc85f6d82",
+      "kind": "体系文件",
+      "tool": "all"
+    },
+    ".dev/system/commands/dev-handoff.md": {
+      "sha256": "1b776766601d77928446ef1cc7f30ed24a893a5b77fb156bc13b12d146ada508",
+      "kind": "体系文件",
+      "tool": "all"
+    },
+    ".dev/system/commands/dev-hotfix.md": {
+      "sha256": "005e818c93cf5d15b354958cb0251ae0319b0d5813b6b67dac1282aa08e84bac",
+      "kind": "体系文件",
+      "tool": "all"
+    },
+    ".dev/system/commands/dev-implement.md": {
+      "sha256": "d19a1f5cbb22bc9d917e49aa787d5d9d27f05ecba99f5c8d22019e33f6876636",
+      "kind": "体系文件",
+      "tool": "all"
+    },
+    ".dev/system/commands/dev-import.md": {
+      "sha256": "2741424de568c1784a0570ae0d7a94e15aacb58dd6e9b2269cb9707bdc9b4212",
+      "kind": "体系文件",
+      "tool": "all"
+    },
+    ".dev/system/commands/dev-init.md": {
+      "sha256": "f93eb155945d7362324d8773156b272291bf08101007be72c848c6b5da5f1075",
+      "kind": "体系文件",
+      "tool": "all"
+    },
+    ".dev/system/commands/dev-issue.md": {
+      "sha256": "92ac7d3c9392e67d1b40022b1b0b84c12000c0d01aad47dfc60525ab2c734f01",
+      "kind": "体系文件",
+      "tool": "all"
+    },
+    ".dev/system/commands/dev-learn.md": {
+      "sha256": "f5cd4a7811d5d47781310e632cd953d2704aff475f081eec922af9eb0f847a27",
+      "kind": "体系文件",
+      "tool": "all"
+    },
+    ".dev/system/commands/dev-packs.md": {
+      "sha256": "495da0dc0e467a78e8fde47430cabb93f6640a76e8bc5aaca14bad8b5ec08db3",
+      "kind": "体系文件",
+      "tool": "all"
+    },
+    ".dev/system/commands/dev-plan.md": {
+      "sha256": "9efb7ef4a572abf7fd2a4777bb578d739e09ae890e6ee381772721fe072ba671",
+      "kind": "体系文件",
+      "tool": "all"
+    },
+    ".dev/system/commands/dev-prototype.md": {
+      "sha256": "c322a6094d304c399f67e0689d4943756af87db6acdae4e6a5fe01e67d9145db",
+      "kind": "体系文件",
+      "tool": "all"
+    },
+    ".dev/system/commands/dev-refactor.md": {
+      "sha256": "c9bac1b4031ebe85b6523af06fb3b4b86a81c1105de660b6cad192e728633874",
+      "kind": "体系文件",
+      "tool": "all"
+    },
+    ".dev/system/commands/dev-release.md": {
+      "sha256": "90a9ebf02d95506a70cace416f1e6c59d49020110207d029d3114cfe387d0e1a",
+      "kind": "体系文件",
+      "tool": "all"
+    },
+    ".dev/system/commands/dev-research.md": {
+      "sha256": "a4ebfe44fca18f1cbeacc0cfc1f9416bde75c0c45038213d8dc5dd6e717be3f3",
+      "kind": "体系文件",
+      "tool": "all"
+    },
+    ".dev/system/commands/dev-retro.md": {
+      "sha256": "8b6dd3ff9bc3d137bd65758480df86d1c7188fd10921d0ea3d984c8d930750b7",
+      "kind": "体系文件",
+      "tool": "all"
+    },
+    ".dev/system/commands/dev-review.md": {
+      "sha256": "4fcc5268180c3de2fd8fc23d8960a09125a1b31a1ca83e76e0948691f442de69",
+      "kind": "体系文件",
+      "tool": "all"
+    },
+    ".dev/system/commands/dev-route.md": {
+      "sha256": "ecf31667fa93f0456096a313dceba1ccd9c71282b479e4723056f415f0157569",
+      "kind": "体系文件",
+      "tool": "all"
+    },
+    ".dev/system/commands/dev-scaffold.md": {
+      "sha256": "b1a8593ca2b8e5fa55f02b6c4574511067796918132ed3b792cdf587b86a4c8e",
+      "kind": "体系文件",
+      "tool": "all"
+    },
+    ".dev/system/commands/dev-session.md": {
+      "sha256": "514bdebf1460f3305449c1f7a483bdd9b2c043ecc3867861d81322b500564a78",
+      "kind": "体系文件",
+      "tool": "all"
+    },
+    ".dev/system/commands/dev-spec.md": {
+      "sha256": "02f511e0ede1017abea51452064a7ce84ec8f12e43a12f787ded00943b3da5a7",
+      "kind": "体系文件",
+      "tool": "all"
+    },
+    ".dev/system/commands/dev-start.md": {
+      "sha256": "504f4d82ce18a2407ab626e537456a15d6c7419a9f53c9715112fa34b14a0e86",
+      "kind": "体系文件",
+      "tool": "all"
+    },
+    ".dev/system/commands/dev-status.md": {
+      "sha256": "334c01bf839b8c94e35b7bec5c9926aae4af454c9a9ccd3796f8e4b48302c73f",
+      "kind": "体系文件",
+      "tool": "all"
+    },
+    ".dev/system/commands/dev-triage.md": {
+      "sha256": "9c21a5bf33c20b6db77f4e496d2abe233049cf64785f9421b3e7a41d62b70109",
+      "kind": "体系文件",
+      "tool": "all"
+    },
+    ".dev/system/commands/dev-verify.md": {
+      "sha256": "06484f84175ae0ccfd1bda6cd4fb3e2e2b07a4a65e81de38cedbb68eefa2ebed",
+      "kind": "体系文件",
+      "tool": "all"
+    },
+    ".dev/system/commands/dev.md": {
+      "sha256": "7c2b4bde757eac683194805d6303bf61bc3625ae986d24d1ec8eeb66d56ad652",
+      "kind": "体系文件",
+      "tool": "all"
+    },
+    ".dev/system/harness/HARNESS.md": {
+      "sha256": "10cc5e835f419b84a7b87ca0af551a4fd8fedf4c37be9c710cf5415381ac92c2",
+      "kind": "体系文件",
+      "tool": "all"
+    },
+    ".dev/system/harness/cli-invoke.md": {
+      "sha256": "d984378d0ea56330e46761ec8cb2efaca5d2e64c8a28e778222a6ece48de037b",
+      "kind": "体系文件",
+      "tool": "all"
+    },
+    ".dev/system/harness/dispatch-protocol.md": {
+      "sha256": "c00a1d9fd90070ecd8d5468eb5523f53a55bf02867ae1754b81904d6b7225bb7",
+      "kind": "体系文件",
+      "tool": "all"
+    },
+    ".dev/system/harness/hooks/guard/agy-pretool.sh": {
+      "sha256": "07f05dc6b815a6cc0531dc78042416e31902a77f64109b104b3726096430c2a1",
+      "kind": "体系文件",
+      "tool": "all"
+    },
+    ".dev/system/harness/hooks/guard/claude-pretool.sh": {
+      "sha256": "8c680778f95deeacf5b7bf4f9a204981feafa9500e1dbfbbe0370ab77231d557",
+      "kind": "体系文件",
+      "tool": "all"
+    },
+    ".dev/system/harness/hooks/guard/claude-prompt.sh": {
+      "sha256": "0ce709b5089fd85933a86c0a29705636609c408d03f730501910b4acc086789c",
+      "kind": "体系文件",
+      "tool": "all"
+    },
+    ".dev/system/harness/hooks/guard/codex-pretool.sh": {
+      "sha256": "2e1521330254e20fa60772243de359540af4b6c35de27f69208be4be7a28c1ba",
+      "kind": "体系文件",
+      "tool": "all"
+    },
+    ".dev/system/harness/hooks/guard/common.sh": {
+      "sha256": "1fc1f5b0aa0bf8b043217375cfa6fa473c1d8daddab6f2ab56638b6f61086e1d",
+      "kind": "体系文件",
+      "tool": "all"
+    },
+    ".dev/system/harness/hooks/guard/cursor-pretool.sh": {
+      "sha256": "2b13e31eb206f5c8dbae24314550f06f305d4afe26f3953e6647d037949743d1",
+      "kind": "体系文件",
+      "tool": "all"
+    },
+    ".dev/system/harness/hooks/guard/cursor-prompt.sh": {
+      "sha256": "8cee273a92c64d8acd8acb0f8de2a1eb22c9b2660b52030586ec92917511b62f",
+      "kind": "体系文件",
+      "tool": "all"
+    },
+    ".dev/system/harness/hooks/guard/git-pre-commit.sh": {
+      "sha256": "a800528ce80b8d6f5e472f177a08b20d7a58d0f778abf1b3154fb2fca5c23e8a",
+      "kind": "体系文件",
+      "tool": "all"
+    },
+    ".dev/system/harness/hooks/guard/git-pre-push.sh": {
+      "sha256": "1e688d0b9d6669dccacdf374e1f3e287f7232b4072eef6674ac2f59dd95de7cd",
+      "kind": "体系文件",
+      "tool": "all"
+    },
+    ".dev/system/harness/hooks/guard/opencode-guard.js": {
+      "sha256": "4225e2c953765439adbc39cc4d5590bcd2c3b43a57a2431dea99059643b766dc",
+      "kind": "体系文件",
+      "tool": "all"
+    },
+    ".dev/system/harness/hooks/guard/pi-guard.ts": {
+      "sha256": "1de1874cf6447a3befc4a9cc8bf06355a0407db74606cd55cc1e84315f31cb56",
+      "kind": "体系文件",
+      "tool": "all"
+    },
+    ".dev/system/harness/hooks/guard/qoder-pretool.sh": {
+      "sha256": "c2240f5761d1843c16883663cbf66471fc6153ab7eaabffde1b3bc23bbba0ccd",
+      "kind": "体系文件",
+      "tool": "all"
+    },
+    ".dev/system/harness/hooks/guard/qoder-prompt.sh": {
+      "sha256": "0f60c811e8be5bf169138150f05dec8aa796eb2b792211c3e8fca1ad3a643671",
+      "kind": "体系文件",
+      "tool": "all"
+    },
+    ".dev/system/harness/hooks/guard/run-command.sh": {
+      "sha256": "b3a954277121c22379c8b228b55b32f9a4d37f4fde8ef425d92466eb0e5c2bf4",
+      "kind": "体系文件",
+      "tool": "all"
+    },
+    ".dev/system/harness/manager.md": {
+      "sha256": "371e2901c49eb82ffb43b5f54d8c9a296717109b9cb45a22b4328da424250974",
+      "kind": "体系文件",
+      "tool": "all"
+    },
+    ".dev/system/harness/pack-conventions.md": {
+      "sha256": "7cd8d287d96675f28237470a9cbcd1baec4d731d91d0618820d79d1c09c1b49d",
+      "kind": "体系文件",
+      "tool": "all"
+    },
+    ".dev/system/harness/scenarios.md": {
+      "sha256": "50bad76c72f21de70d798f1d21246a81ee54d55cfdbb52caabbd9d31be41128e",
+      "kind": "体系文件",
+      "tool": "all"
+    },
+    ".dev/system/harness/session-start.md": {
+      "sha256": "19e79d4ca6605c69ba8d9c8d2c1fd891b5fed3d709197ac6f5145a6c33ac2c6d",
+      "kind": "体系文件",
+      "tool": "all"
+    },
+    ".dev/system/harness/state-reminders.md": {
+      "sha256": "caad6b7237d9c65ed0c8525bfc00c2d69ea5b0df73849f90a2162a0ac5082128",
+      "kind": "体系文件",
+      "tool": "all"
+    },
+    ".dev/system/rules/00-general.md": {
+      "sha256": "347a21bce81047f8c587bb25592afefcf22fbd4792bfcf8e39a34b111c6d294e",
+      "kind": "体系文件",
+      "tool": "all"
+    },
+    ".dev/system/rules/01-clarification.md": {
+      "sha256": "6629d58c7eeb40a4f19e366f152cd8d58a046665d20f0b96a89affd40cbbf3e7",
+      "kind": "体系文件",
+      "tool": "all"
+    },
+    ".dev/system/rules/02-spec-writing.md": {
+      "sha256": "bbc605f8aff30146d29189ef0dbb120def823845512b6280f659c8fd7353c1c1",
+      "kind": "体系文件",
+      "tool": "all"
+    },
+    ".dev/system/rules/03-implementation.md": {
+      "sha256": "bfb07c75fe671e161ae02f6d1c3ac1a880cbb268ad04f73dee46473f5b83883f",
+      "kind": "体系文件",
+      "tool": "all"
+    },
+    ".dev/system/rules/04-debugging.md": {
+      "sha256": "56d62d4d9442302ae65b810998bb208107c24623976a546a335e5ade575dcd28",
+      "kind": "体系文件",
+      "tool": "all"
+    },
+    ".dev/system/rules/05-verification-review.md": {
+      "sha256": "efa6d503e9c9e474eb38cd8a55f22ac6755807343e1adb0ed6c88d6061db3608",
+      "kind": "体系文件",
+      "tool": "all"
+    },
+    ".dev/system/rules/06-git-finish.md": {
+      "sha256": "eae0841a5980d5794b936e33910b8bd3131ba86f2734bfc79640144ee724b992",
+      "kind": "体系文件",
+      "tool": "all"
+    },
+    ".dev/system/rules/07-memory.md": {
+      "sha256": "135bce9eee54961e79024e9b87f1c2b54567bf657bde59bbd41e27d8eab7f38b",
+      "kind": "体系文件",
+      "tool": "all"
+    },
+    ".dev/system/rules/08-levels.md": {
+      "sha256": "8d260609f31b4347ba4267afe24224cdb04a6b2c066044d08c5a7853eeaafcc0",
+      "kind": "体系文件",
+      "tool": "all"
+    },
+    ".dev/system/scripts/_dashboard_config.js": {
+      "sha256": "a698c028bf076ab6217f981ffa50e56c959e9f13e68b74333578aa8c1e6ed061",
+      "kind": "体系文件",
+      "tool": "all"
+    },
+    ".dev/system/scripts/changes.py": {
+      "sha256": "5e4347a707527964cff1572a5d69db9cecd06f2caac66b4c262dc7aeb2c8a2a7",
+      "kind": "体系文件",
+      "tool": "all"
+    },
+    ".dev/system/scripts/cli_engines.py": {
+      "sha256": "d9335e83b3b3323e1d2acfbc61151a64ee5cfd8c5536231d041d83e1826ba186",
+      "kind": "体系文件",
+      "tool": "all"
+    },
+    ".dev/system/scripts/dashboard.py": {
+      "sha256": "978727ab6e42665861fd1ad50a7f4cc3d36cdb4ceb14199cf3ff0e2751e48df6",
+      "kind": "体系文件",
+      "tool": "all"
+    },
+    ".dev/system/scripts/dashboard_config.py": {
+      "sha256": "6e730ea8451ee972cba0bdee896e8bafd1405e415baa5962248681a61a2dba5e",
+      "kind": "体系文件",
+      "tool": "all"
+    },
+    ".dev/system/scripts/external_agents.py": {
+      "sha256": "9ab7266218793b51abcca26b77a8b39a7b355ecd19e05d2638141bda32c0b287",
+      "kind": "体系文件",
+      "tool": "all"
+    },
+    ".dev/system/scripts/gates.py": {
+      "sha256": "39827801a9266adb91d51caf863c6ab20e1525da96ee3b95d86ef7935b2a6cd8",
+      "kind": "体系文件",
+      "tool": "all"
+    },
+    ".dev/system/scripts/guard.py": {
+      "sha256": "d2a935bc3984594b554aefd346cc1fbd12e4a87ab30c47f4c34c597b7cf2b30a",
+      "kind": "体系文件",
+      "tool": "all"
+    },
+    ".dev/system/scripts/handoff_checks.py": {
+      "sha256": "9b71978f0878664c8c631e002a5ed6e1ceb068d6811c6bb1f142ba6635e5e9a5",
+      "kind": "体系文件",
+      "tool": "all"
+    },
+    ".dev/system/scripts/install": {
+      "sha256": "2adb37dfbc018a7a6d7b545d1865b7a60bbe19f995de641c207f241023808e9b",
+      "kind": "体系文件",
+      "tool": "all"
+    },
+    ".dev/system/scripts/install.py": {
+      "sha256": "818fd50f57a99ed7bb1923140f61bdfbd06175e72ef0a8bf6236d0a02e009473",
+      "kind": "体系文件",
+      "tool": "all"
+    },
+    ".dev/system/scripts/model_router.py": {
+      "sha256": "b8b03d5721f21be2baf6e5676f5df253d4329bdc1bb5141f4e5099e37c88b208",
+      "kind": "体系文件",
+      "tool": "all"
+    },
+    ".dev/system/scripts/packs.py": {
+      "sha256": "bec4f36396ae226c49f3799d93da4eb2a5b8aa541fab5724cbb3eacb5cab42c7",
+      "kind": "体系文件",
+      "tool": "all"
+    },
+    ".dev/system/scripts/projects_registry.py": {
+      "sha256": "7b74f28a08dffa9b662ff36c9142e784cfc07d48a3b3edfbea011c997838c2ac",
+      "kind": "体系文件",
+      "tool": "all"
+    },
+    ".dev/system/scripts/runner.py": {
+      "sha256": "bd4a7ab8d2dcdb84e2a6fc00a4edcd6edc2c3a07f457e37150e38e5fbffea0ad",
+      "kind": "体系文件",
+      "tool": "all"
+    },
+    ".dev/system/scripts/session_digest.py": {
+      "sha256": "b779f729d9405cbeaec811a064526d7e94707a627da4593a8e6667a47878370e",
+      "kind": "体系文件",
+      "tool": "all"
+    },
+    ".dev/system/scripts/sessions.py": {
+      "sha256": "57dfa0d0a058db24210bf97a4435060f7bb46e48a53a0bd58704b284aa311ec9",
+      "kind": "体系文件",
+      "tool": "all"
+    },
+    ".dev/system/scripts/tests/test_external_invoke.py": {
+      "sha256": "8cb07e1a54f5ab9cdddf6a7d198e56b2ea1574747a478d49c5c8e175a3cd767b",
+      "kind": "体系文件",
+      "tool": "all"
+    },
+    ".dev/system/scripts/tests/test_gates.py": {
+      "sha256": "6bda38d989f65c31ecb87ca7aaabe2b5f39ad17d9a50abca0fa3f1971e448249",
+      "kind": "体系文件",
+      "tool": "all"
+    },
+    ".dev/system/scripts/tests/test_guard.py": {
+      "sha256": "a7622c41d784db8e1add7e5d8a7fd7ae8f67b7d0eb764feefb836d12be8d9084",
+      "kind": "体系文件",
+      "tool": "all"
+    },
+    ".dev/system/scripts/tests/test_packs.py": {
+      "sha256": "0d258ed9fe761bbbe6765ff57a4e7e9fd6b155958ed27092815a6e15190b4853",
+      "kind": "体系文件",
+      "tool": "all"
+    },
+    ".dev/system/scripts/tests/test_runner_and_agents.py": {
+      "sha256": "b0fdb65091382520f7bb0a5f73ad79f1159080776053a6cce48b3895bd5b98f2",
+      "kind": "体系文件",
+      "tool": "all"
+    },
+    ".dev/system/scripts/tests/test_v27_enhancements.py": {
+      "sha256": "5598c1d228e6cff3865b8f10e55f98fd9ad9e4151f4ab03493291ebd90d7e23c",
+      "kind": "体系文件",
+      "tool": "all"
+    },
+    ".dev/system/scripts/tests/test_v27_extras.py": {
+      "sha256": "bfcabaecf7866501afa2fa1077bfd4b7c180e239e2b71a0f2d0a2f7c502b69fd",
+      "kind": "体系文件",
+      "tool": "all"
+    },
+    ".dev/system/scripts/tests/test_v28_handoff.py": {
+      "sha256": "64847f41f09201c660678b08170af7eb8dec92259f82d04d5fb418edc993457d",
+      "kind": "体系文件",
+      "tool": "all"
+    },
+    ".dev/system/scripts/tests/test_v29_routing.py": {
+      "sha256": "a35cbd1084bd1a03d749aa5fd858491d49d7940b671e4cd21b01985492f43768",
+      "kind": "体系文件",
+      "tool": "all"
+    },
+    ".dev/system/scripts/tests/test_v30_dynamic_routing.py": {
+      "sha256": "2204dab61a77e0b21600183d325dee86edfee22bc980382fa96155df62013cd9",
+      "kind": "体系文件",
+      "tool": "all"
+    },
+    ".dev/system/scripts/tests/test_v31_dashboard_config.py": {
+      "sha256": "1a879af6a9e4da74af5b1e3e292cbfad27a8567326dea927afa9bcbd7eb18ca8",
+      "kind": "体系文件",
+      "tool": "all"
+    },
+    ".dev/system/skills/dev-agents/SKILL.md": {
+      "sha256": "6cd2e0f76d561293325fb2280a47bf4b6dd5dfcb09b42a411e2a67bc7c821e4b",
+      "kind": "体系文件",
+      "tool": "all"
+    },
+    ".dev/system/skills/dev-archive/SKILL.md": {
+      "sha256": "2dc1807b1a2702da1e57127ace6b8845d750d2ccf2844fad98c63264e856650d",
+      "kind": "体系文件",
+      "tool": "all"
+    },
+    ".dev/system/skills/dev-clarify/SKILL.md": {
+      "sha256": "793deca2f58db81ddb81d7449681647c09a0ebbc9dc6bbdd5762f59cdaa3dacc",
+      "kind": "体系文件",
+      "tool": "all"
+    },
+    ".dev/system/skills/dev-continue/SKILL.md": {
+      "sha256": "71d78b8689d5179698a4891ba239879370bbfa35d70c27939e6f23f37a128892",
+      "kind": "体系文件",
+      "tool": "all"
+    },
+    ".dev/system/skills/dev-debug/SKILL.md": {
+      "sha256": "d225d72d174c199215d9e7128dea35bc26f2a1a68521f5ebedc97a089e21ba22",
+      "kind": "体系文件",
+      "tool": "all"
+    },
+    ".dev/system/skills/dev-deps/SKILL.md": {
+      "sha256": "e1c127f0a0ce919a36b01b145f6d46401292a255308ca5783116cb0f5d68ba8a",
+      "kind": "体系文件",
+      "tool": "all"
+    },
+    ".dev/system/skills/dev-dispatch/SKILL.md": {
+      "sha256": "41d2ebf39eb623196d320a640e6a61bfc5ab15efffb26fc72d25f372de2b0a27",
+      "kind": "体系文件",
+      "tool": "all"
+    },
+    ".dev/system/skills/dev-docs/SKILL.md": {
+      "sha256": "6b598da4b24842cb1966bfd453adf6952474de9344e048265e5798bd0ba57284",
+      "kind": "体系文件",
+      "tool": "all"
+    },
+    ".dev/system/skills/dev-dump/SKILL.md": {
+      "sha256": "7fda9e238e6b34c78d5f2cc6fd32e2cc82c4945b4452a555d8dba7a2935ed31a",
+      "kind": "体系文件",
+      "tool": "all"
+    },
+    ".dev/system/skills/dev-explore/SKILL.md": {
+      "sha256": "421901b7ed6d709b36e13014386ebc0ce8ae9de91600742e38169bffa86fc5f1",
+      "kind": "体系文件",
+      "tool": "all"
+    },
+    ".dev/system/skills/dev-extract/SKILL.md": {
+      "sha256": "e499f2665b51eab7b63795ed3a340f9e21365f496abdf142e2b6532797a85b1a",
+      "kind": "体系文件",
+      "tool": "all"
+    },
+    ".dev/system/skills/dev-finish/SKILL.md": {
+      "sha256": "abcf2c8f8d603312080dc319ee10dc3512ba125240408b7464e9b9afe94d6def",
+      "kind": "体系文件",
+      "tool": "all"
+    },
+    ".dev/system/skills/dev-handoff/SKILL.md": {
+      "sha256": "20a8e0e6a4cc6a217ec15a0ae7791ca57d078d038b2050ad2c7ef26c7b5ae7a7",
+      "kind": "体系文件",
+      "tool": "all"
+    },
+    ".dev/system/skills/dev-implement/SKILL.md": {
+      "sha256": "c2a3f7d8fa327aff30b6169c5554b857ce279f429664cafb9e9843f567eb2c12",
+      "kind": "体系文件",
+      "tool": "all"
+    },
+    ".dev/system/skills/dev-import/SKILL.md": {
+      "sha256": "62bff66ba4270fcaad55282a4ae7bec49bb71ab29bdb0573fa051404f8ae0e79",
+      "kind": "体系文件",
+      "tool": "all"
+    },
+    ".dev/system/skills/dev-improve/SKILL.md": {
+      "sha256": "3f941f256c8821d0dd487a52859a242a6a6cbb4403d6023e77969abb82080ca5",
+      "kind": "体系文件",
+      "tool": "all"
+    },
+    ".dev/system/skills/dev-init/SKILL.md": {
+      "sha256": "279ede77ac34465b0e664f08fbbce2762ef2e741e565a2654249884802ff559b",
+      "kind": "体系文件",
+      "tool": "all"
+    },
+    ".dev/system/skills/dev-issue/SKILL.md": {
+      "sha256": "5787df1db6e6a59600c1d935d899576a4cc5e617be7d147e3975cd56b31c7beb",
+      "kind": "体系文件",
+      "tool": "all"
+    },
+    ".dev/system/skills/dev-learn/SKILL.md": {
+      "sha256": "4b5ff180a157b005311580cd82a91c192c6df291bac4559a54a68c6ba7874fab",
+      "kind": "体系文件",
+      "tool": "all"
+    },
+    ".dev/system/skills/dev-packs/SKILL.md": {
+      "sha256": "319fc1235ad29a9a734c420fe4b403557648e00e1319e63ad4a21e8c93b561f8",
+      "kind": "体系文件",
+      "tool": "all"
+    },
+    ".dev/system/skills/dev-plan/SKILL.md": {
+      "sha256": "5be8d4b27ef384ded67eb24af16b9a3cb611c588aea9dfc121f6fe4604e74d35",
+      "kind": "体系文件",
+      "tool": "all"
+    },
+    ".dev/system/skills/dev-prototype/SKILL.md": {
+      "sha256": "885ad268e15b34ba2199cf1701a19649f00ac85c58193b6fc2be0deca84c87f4",
+      "kind": "体系文件",
+      "tool": "all"
+    },
+    ".dev/system/skills/dev-refactor/SKILL.md": {
+      "sha256": "f1724a4d7528235958d3b92a4d936edf4204bd43693be158e84412134183b918",
+      "kind": "体系文件",
+      "tool": "all"
+    },
+    ".dev/system/skills/dev-release/SKILL.md": {
+      "sha256": "87baf19369a0092387cc96a6e5af3d47e7366ec89b5185968bd0bad2bfd22732",
+      "kind": "体系文件",
+      "tool": "all"
+    },
+    ".dev/system/skills/dev-research/SKILL.md": {
+      "sha256": "21a00869e900214f0304f13d631f987ad615c0dffa9342e6c6ec709f0c6c8c61",
+      "kind": "体系文件",
+      "tool": "all"
+    },
+    ".dev/system/skills/dev-retro/SKILL.md": {
+      "sha256": "0eeeccf1fad67654880f840b43e5498d413656b8f5da16193a544120a6893c4b",
+      "kind": "体系文件",
+      "tool": "all"
+    },
+    ".dev/system/skills/dev-review/SKILL.md": {
+      "sha256": "ec3321e506e587423d075c5d51fc95207b30d95c2001ed3020b92ca58fd70fca",
+      "kind": "体系文件",
+      "tool": "all"
+    },
+    ".dev/system/skills/dev-router/SKILL.md": {
+      "sha256": "f3bfe79c14f107b2c4533942c27fc86f7922ede8909865696ed0a914ab580ed7",
+      "kind": "体系文件",
+      "tool": "all"
+    },
+    ".dev/system/skills/dev-scaffold/SKILL.md": {
+      "sha256": "8c12662073ff3c3f79382d80ee4c65b94ee40dab3b56f4dc6a6753c1af6246c7",
+      "kind": "体系文件",
+      "tool": "all"
+    },
+    ".dev/system/skills/dev-session/SKILL.md": {
+      "sha256": "0d064dd3e8e28caf4c6c0ca88faea5aad9463e60cda1c8c7ba82eb8dfd89bb29",
+      "kind": "体系文件",
+      "tool": "all"
+    },
+    ".dev/system/skills/dev-spec/SKILL.md": {
+      "sha256": "e8eea34e8852923a42a163e045b321197fceb0f9cb6d3c27effec3265b097a9c",
+      "kind": "体系文件",
+      "tool": "all"
+    },
+    ".dev/system/skills/dev-start/SKILL.md": {
+      "sha256": "f378f709b9a3a4335cd9217a2dc26179fc8c3e3121d911fcb4fd61c9f328a927",
+      "kind": "体系文件",
+      "tool": "all"
+    },
+    ".dev/system/skills/dev-status/SKILL.md": {
+      "sha256": "cd9de7473cded2ca58661b0e764d6826f3d443ce5e6c238087dfc5e8dbc1c757",
+      "kind": "体系文件",
+      "tool": "all"
+    },
+    ".dev/system/skills/dev-triage/SKILL.md": {
+      "sha256": "df63541c6e1848b31cbf84d23f2bb854f9b415012e6334db17064229385e765b",
+      "kind": "体系文件",
+      "tool": "all"
+    },
+    ".dev/system/skills/dev-verify/SKILL.md": {
+      "sha256": "96d78ee51792964f592132d4980c3eb12ca542c52f3a69b7eafc41e22c349c2d",
+      "kind": "体系文件",
+      "tool": "all"
+    },
+    ".dev/system/templates/change/change-meta.yaml": {
+      "sha256": "288e52598c043dfa888df5eae90682b3f65dd3145e12142c216dfafc5abb7d65",
+      "kind": "体系文件",
+      "tool": "all"
+    },
+    ".dev/system/templates/change/design.md": {
+      "sha256": "ddcf551809f66ce8949bb3202fcd1e83837f85edcc8b92a1cbd81b4306cd0b3f",
+      "kind": "体系文件",
+      "tool": "all"
+    },
+    ".dev/system/templates/change/progress.md": {
+      "sha256": "0e7b250671f295fb632bb61d669f6baa75e12dbf99e4df9f6446a140727f9b63",
+      "kind": "体系文件",
+      "tool": "all"
+    },
+    ".dev/system/templates/change/proposal.md": {
+      "sha256": "2488dbfd0b19f06378ba73f2c4ea217bb1055c41ee1f19d811a31a4d56795f09",
+      "kind": "体系文件",
+      "tool": "all"
+    },
+    ".dev/system/templates/change/spec-delta.md": {
+      "sha256": "33cfc390dd0ea9748776a57ac040bb4357cccc107c646c8b7790d83bbab4da7f",
+      "kind": "体系文件",
+      "tool": "all"
+    },
+    ".dev/system/templates/change/tasks.md": {
+      "sha256": "fdc17bbaf69f68e28c330bbae2b946e09257ef4c5bbb84fbfedc499a780424f8",
+      "kind": "体系文件",
+      "tool": "all"
+    },
+    ".dev/system/templates/context-dump.md": {
+      "sha256": "64aa6dbd1bb3b0444b97b9b5e471e017fe4562c37c3f6f757c273e10b9ab267b",
+      "kind": "体系文件",
+      "tool": "all"
+    },
+    ".dev/system/templates/context-manifest.md": {
+      "sha256": "162b43718c9aa5e7411e5f536da359d09edf34f323aabe5111f1ddf81186c12c",
+      "kind": "体系文件",
+      "tool": "all"
+    },
+    ".dev/system/templates/decision-brief.md": {
+      "sha256": "16f8cd16c9900bdb537bcfeee5b85be0234949ff45d48a0ca67b3db50ef0c011",
+      "kind": "体系文件",
+      "tool": "all"
+    },
+    ".dev/system/templates/dev/README.md": {
+      "sha256": "766c82b4bc52448898cf02c693a34eaa9c55493ae683427ae13b45b52a078382",
+      "kind": "体系文件",
+      "tool": "all"
+    },
+    ".dev/system/templates/dev/config.yaml": {
+      "sha256": "7afd9dc95f8b817e3b2282fbfd52175821bd930cf0a85929e5ce52baa920255a",
+      "kind": "体系文件",
+      "tool": "all"
+    },
+    ".dev/system/templates/dev/dev-link.yaml": {
+      "sha256": "6980421f738a47d40d15b9efa59e818a351d813bf8a90e0b04333902893ad76e",
+      "kind": "体系文件",
+      "tool": "all"
+    },
+    ".dev/system/templates/dev/entry-snippet.md": {
+      "sha256": "61e89072a312359274872e0c22198f2084947e57da0b003fcb556243d4eca689",
+      "kind": "体系文件",
+      "tool": "all"
+    },
+    ".dev/system/templates/dev/knowledge-index.md": {
+      "sha256": "c18f2d16dc6397b3ca80ea2065e6e86a47b2c76390d67531a94c0a7da0b14f2b",
+      "kind": "体系文件",
+      "tool": "all"
+    },
+    ".dev/system/templates/dev/open-questions.md": {
+      "sha256": "e0736396e62ce0fae005fc9b7c5b0311cb4b5504418860c621e9186a1ec12103",
+      "kind": "体系文件",
+      "tool": "all"
+    },
+    ".dev/system/templates/dev/out-of-scope.md": {
+      "sha256": "4f0f2b975c519d1b2cf176cb62f4039b18d0dbfc2a2c8d1d522252f22557e594",
+      "kind": "体系文件",
+      "tool": "all"
+    },
+    ".dev/system/templates/dev/wiki-README.md": {
+      "sha256": "a23af86d0cf21ea5d13e0b0370798e2ae019691678a515a52cabe44facb5718f",
+      "kind": "体系文件",
+      "tool": "all"
+    },
+    ".dev/system/templates/external-agent-roles.yaml": {
+      "sha256": "8d0706d134d343e4edb8e522664f4852dd5b863f99653daad95cb9fe9c2fd6ad",
+      "kind": "体系文件",
+      "tool": "all"
+    },
+    ".dev/system/templates/handoff-to-manager.md": {
+      "sha256": "8cb482ded012de14d19656e5df4573be6223889f25432d074610fd0f19c4a24f",
+      "kind": "体系文件",
+      "tool": "all"
+    },
+    ".dev/system/templates/handoff.md": {
+      "sha256": "14d300c825fe2587f679278d2eacc0650d1645d02ed5b10000bdaa58b1c55b3a",
+      "kind": "体系文件",
+      "tool": "all"
+    },
+    ".dev/system/templates/knowledge/adr.md": {
+      "sha256": "7b7b767beee805ee965b0fad2b352e62fc4222f42a90332fc9eec6e6a3a21050",
+      "kind": "体系文件",
+      "tool": "all"
+    },
+    ".dev/system/templates/knowledge/glossary.md": {
+      "sha256": "7735c08bffc9229580e11a436797234d4cd3d4a39bdf685d0d1b09fae6f31df4",
+      "kind": "体系文件",
+      "tool": "all"
+    },
+    ".dev/system/templates/knowledge/journal-entry.md": {
+      "sha256": "7721364db08bca3d982356fce94f8037602e49badf9c3ea669ec5c84be2abfe8",
+      "kind": "体系文件",
+      "tool": "all"
+    },
+    ".dev/system/templates/knowledge/spec-entry.md": {
+      "sha256": "12d77db89799ba55bee7db61309ed26f184bd3ba3978f365ed379cef81ab93e1",
+      "kind": "体系文件",
+      "tool": "all"
+    },
+    ".dev/system/templates/questionnaire.md": {
+      "sha256": "4898ff604197dd60b2e22ca4c0eca8f502844e6142956f75115f9b106aa96b2a",
+      "kind": "体系文件",
+      "tool": "all"
+    },
+    ".dev/system/templates/release-checklist.md": {
+      "sha256": "7951275e27687f310003e1b7c9b21cdbe1b5cbf7a72b04deaee833e3d961659a",
+      "kind": "体系文件",
+      "tool": "all"
+    },
+    ".dev/system/templates/review-report.md": {
+      "sha256": "252133d38dddea30b867c2579c3e84d932d5b6491dd4b83e12590428229e77e3",
+      "kind": "体系文件",
+      "tool": "all"
+    },
+    ".dev/system/templates/state.yaml": {
+      "sha256": "b1dab87608fd9a1e4205ebf5739cb6a1d14b66540ceddd46d29ffe38a479a925",
+      "kind": "体系文件",
+      "tool": "all"
+    },
+    ".dev/system/templates/task-brief.md": {
+      "sha256": "29ab5ed12ae8a0910a2b218935cf9c515f605a2f414ccfd8f659451f11fa05ab",
+      "kind": "体系文件",
+      "tool": "all"
+    },
+    ".dev/system/templates/triage.md": {
+      "sha256": "cca57d44e901f8bbf807109c1faae1356afbbd411efe9ec72f458879b682ff52",
+      "kind": "体系文件",
+      "tool": "all"
+    },
+    ".dev/system/templates/verification-report.md": {
+      "sha256": "47595d7010eb7dd9b62686e628755405f3d93804c0fbeff8f0193ba0ca70e1e0",
+      "kind": "体系文件",
+      "tool": "all"
+    }
+  },
+  "entries": {
+    "AGENTS.md": {
+      "sha256": "f8c333abecd665081e99f41e99fe0342cb25f3200abde30478d4372f719f9ca9",
+      "tool": "cursor"
+    }
+  },
+  "links": {
+    ".agents/skills/dev-agents": {
+      "type": "symlink",
+      "target": "../../.dev/system/skills/dev-agents",
+      "kind": "技能",
+      "tools": [
+        "cursor"
+      ]
+    },
+    ".agents/skills/dev-archive": {
+      "type": "symlink",
+      "target": "../../.dev/system/skills/dev-archive",
+      "kind": "技能",
+      "tools": [
+        "cursor"
+      ]
+    },
+    ".agents/skills/dev-clarify": {
+      "type": "symlink",
+      "target": "../../.dev/system/skills/dev-clarify",
+      "kind": "技能",
+      "tools": [
+        "cursor"
+      ]
+    },
+    ".agents/skills/dev-continue": {
+      "type": "symlink",
+      "target": "../../.dev/system/skills/dev-continue",
+      "kind": "技能",
+      "tools": [
+        "cursor"
+      ]
+    },
+    ".agents/skills/dev-debug": {
+      "type": "symlink",
+      "target": "../../.dev/system/skills/dev-debug",
+      "kind": "技能",
+      "tools": [
+        "cursor"
+      ]
+    },
+    ".agents/skills/dev-deps": {
+      "type": "symlink",
+      "target": "../../.dev/system/skills/dev-deps",
+      "kind": "技能",
+      "tools": [
+        "cursor"
+      ]
+    },
+    ".agents/skills/dev-dispatch": {
+      "type": "symlink",
+      "target": "../../.dev/system/skills/dev-dispatch",
+      "kind": "技能",
+      "tools": [
+        "cursor"
+      ]
+    },
+    ".agents/skills/dev-docs": {
+      "type": "symlink",
+      "target": "../../.dev/system/skills/dev-docs",
+      "kind": "技能",
+      "tools": [
+        "cursor"
+      ]
+    },
+    ".agents/skills/dev-dump": {
+      "type": "symlink",
+      "target": "../../.dev/system/skills/dev-dump",
+      "kind": "技能",
+      "tools": [
+        "cursor"
+      ]
+    },
+    ".agents/skills/dev-explore": {
+      "type": "symlink",
+      "target": "../../.dev/system/skills/dev-explore",
+      "kind": "技能",
+      "tools": [
+        "cursor"
+      ]
+    },
+    ".agents/skills/dev-extract": {
+      "type": "symlink",
+      "target": "../../.dev/system/skills/dev-extract",
+      "kind": "技能",
+      "tools": [
+        "cursor"
+      ]
+    },
+    ".agents/skills/dev-finish": {
+      "type": "symlink",
+      "target": "../../.dev/system/skills/dev-finish",
+      "kind": "技能",
+      "tools": [
+        "cursor"
+      ]
+    },
+    ".agents/skills/dev-handoff": {
+      "type": "symlink",
+      "target": "../../.dev/system/skills/dev-handoff",
+      "kind": "技能",
+      "tools": [
+        "cursor"
+      ]
+    },
+    ".agents/skills/dev-implement": {
+      "type": "symlink",
+      "target": "../../.dev/system/skills/dev-implement",
+      "kind": "技能",
+      "tools": [
+        "cursor"
+      ]
+    },
+    ".agents/skills/dev-import": {
+      "type": "symlink",
+      "target": "../../.dev/system/skills/dev-import",
+      "kind": "技能",
+      "tools": [
+        "cursor"
+      ]
+    },
+    ".agents/skills/dev-improve": {
+      "type": "symlink",
+      "target": "../../.dev/system/skills/dev-improve",
+      "kind": "技能",
+      "tools": [
+        "cursor"
+      ]
+    },
+    ".agents/skills/dev-init": {
+      "type": "symlink",
+      "target": "../../.dev/system/skills/dev-init",
+      "kind": "技能",
+      "tools": [
+        "cursor"
+      ]
+    },
+    ".agents/skills/dev-issue": {
+      "type": "symlink",
+      "target": "../../.dev/system/skills/dev-issue",
+      "kind": "技能",
+      "tools": [
+        "cursor"
+      ]
+    },
+    ".agents/skills/dev-learn": {
+      "type": "symlink",
+      "target": "../../.dev/system/skills/dev-learn",
+      "kind": "技能",
+      "tools": [
+        "cursor"
+      ]
+    },
+    ".agents/skills/dev-packs": {
+      "type": "symlink",
+      "target": "../../.dev/system/skills/dev-packs",
+      "kind": "技能",
+      "tools": [
+        "cursor"
+      ]
+    },
+    ".agents/skills/dev-plan": {
+      "type": "symlink",
+      "target": "../../.dev/system/skills/dev-plan",
+      "kind": "技能",
+      "tools": [
+        "cursor"
+      ]
+    },
+    ".agents/skills/dev-prototype": {
+      "type": "symlink",
+      "target": "../../.dev/system/skills/dev-prototype",
+      "kind": "技能",
+      "tools": [
+        "cursor"
+      ]
+    },
+    ".agents/skills/dev-refactor": {
+      "type": "symlink",
+      "target": "../../.dev/system/skills/dev-refactor",
+      "kind": "技能",
+      "tools": [
+        "cursor"
+      ]
+    },
+    ".agents/skills/dev-release": {
+      "type": "symlink",
+      "target": "../../.dev/system/skills/dev-release",
+      "kind": "技能",
+      "tools": [
+        "cursor"
+      ]
+    },
+    ".agents/skills/dev-research": {
+      "type": "symlink",
+      "target": "../../.dev/system/skills/dev-research",
+      "kind": "技能",
+      "tools": [
+        "cursor"
+      ]
+    },
+    ".agents/skills/dev-retro": {
+      "type": "symlink",
+      "target": "../../.dev/system/skills/dev-retro",
+      "kind": "技能",
+      "tools": [
+        "cursor"
+      ]
+    },
+    ".agents/skills/dev-review": {
+      "type": "symlink",
+      "target": "../../.dev/system/skills/dev-review",
+      "kind": "技能",
+      "tools": [
+        "cursor"
+      ]
+    },
+    ".agents/skills/dev-router": {
+      "type": "symlink",
+      "target": "../../.dev/system/skills/dev-router",
+      "kind": "技能",
+      "tools": [
+        "cursor"
+      ]
+    },
+    ".agents/skills/dev-scaffold": {
+      "type": "symlink",
+      "target": "../../.dev/system/skills/dev-scaffold",
+      "kind": "技能",
+      "tools": [
+        "cursor"
+      ]
+    },
+    ".agents/skills/dev-session": {
+      "type": "symlink",
+      "target": "../../.dev/system/skills/dev-session",
+      "kind": "技能",
+      "tools": [
+        "cursor"
+      ]
+    },
+    ".agents/skills/dev-spec": {
+      "type": "symlink",
+      "target": "../../.dev/system/skills/dev-spec",
+      "kind": "技能",
+      "tools": [
+        "cursor"
+      ]
+    },
+    ".agents/skills/dev-start": {
+      "type": "symlink",
+      "target": "../../.dev/system/skills/dev-start",
+      "kind": "技能",
+      "tools": [
+        "cursor"
+      ]
+    },
+    ".agents/skills/dev-status": {
+      "type": "symlink",
+      "target": "../../.dev/system/skills/dev-status",
+      "kind": "技能",
+      "tools": [
+        "cursor"
+      ]
+    },
+    ".agents/skills/dev-triage": {
+      "type": "symlink",
+      "target": "../../.dev/system/skills/dev-triage",
+      "kind": "技能",
+      "tools": [
+        "cursor"
+      ]
+    },
+    ".agents/skills/dev-verify": {
+      "type": "symlink",
+      "target": "../../.dev/system/skills/dev-verify",
+      "kind": "技能",
+      "tools": [
+        "cursor"
+      ]
+    },
+    ".cursor/hooks/common.sh": {
+      "type": "symlink",
+      "target": "../../.dev/system/harness/hooks/guard/common.sh",
+      "kind": "护栏适配",
+      "tools": [
+        "cursor"
+      ]
+    },
+    ".cursor/hooks/cursor-pretool.sh": {
+      "type": "symlink",
+      "target": "../../.dev/system/harness/hooks/guard/cursor-pretool.sh",
+      "kind": "护栏适配",
+      "tools": [
+        "cursor"
+      ]
+    },
+    ".cursor/hooks/cursor-prompt.sh": {
+      "type": "symlink",
+      "target": "../../.dev/system/harness/hooks/guard/cursor-prompt.sh",
+      "kind": "护栏适配",
+      "tools": [
+        "cursor"
+      ]
+    },
+    ".cursor/hooks/run-command.sh": {
+      "type": "symlink",
+      "target": "../../.dev/system/harness/hooks/guard/run-command.sh",
+      "kind": "护栏适配",
+      "tools": [
+        "cursor"
+      ]
+    }
+  },
+  "link_mode": "symlink"
+}

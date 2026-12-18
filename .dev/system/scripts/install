@@ -1,0 +1,9 @@
+#!/usr/bin/env bash
+# 入口包装：调用同目录下的 install.py。需要 python3。
+set -euo pipefail
+DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+if command -v python3 >/dev/null 2>&1; then
+  exec python3 "$DIR/install.py" "$@"
+fi
+echo "需要 python3（3.8 及以上）" >&2
+exit 1

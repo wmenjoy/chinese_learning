@@ -1,0 +1,3 @@
+# .dev/changes/<变更名>/change.yaml
+skip_specs: false          # 仅当行为层面没有变化（纯重构、工具、文档）时设为 true
+retire_capabilities: false # 仅当本次变更会移除某能力的最后一条要求、并确认要删除该能力时设为 true
