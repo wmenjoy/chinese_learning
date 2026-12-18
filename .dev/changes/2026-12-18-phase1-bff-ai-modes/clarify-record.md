@@ -2,25 +2,33 @@
 
 ## 情况判定
 
-复杂级。产品范围与分期已在策略/计划/preferences 锁定；本轮 **不重问范围**，只做需求收敛、对照仓库现状、给出实现推荐。
+复杂级。澄清按批次与用户对齐；**禁止**把未确认批次写成已定需求。
 
-## 已读
+## 批次状态
 
-- `/cursor/stores/self/docs/optimization-strategy.md`
-- `/cursor/stores/self/plans/optimization-strategy.plan.md`
-- `/cursor/stores/self/docs/system-skills-harness.md`
-- `/cursor/stores/self/preferences.md`
-- `.dev/glossary/GLOSSARY.md`、`.dev/config.yaml`
-- 代码：`src/config/config.ts`、`openRouterService.ts`、`chatService.ts`、`CharacterLearning.tsx` / `CharacterDictionary.tsx`、`vite.config.ts`
+| 批次 | 状态 | 说明 |
+|---|---|---|
+| **目标**（目标 / 非目标·反目标 / 机制倾向） | **用户已确认**（root chat，2026-12-18） | 已写入 `proposal.md`；本记录标明「仅此批次」 |
+| 内容 | 未确认 | **不编造**内容清单 |
+| 工程实现（含 BFF 等） | 未确认 | 不把旧 proposal 里的推荐方案当作用户确认 |
 
-## 复述（请用户核对）
+## 纠错
 
-阶段 1 要交付的是：把 AI 调用收进同源 BFF（文本流式 + 生图，密钥不出浏览器），做出可嵌入的四模式教学引擎，并在识字、成语上各跑通「互动 / 可视化 / 游戏 / 系统」最小闭环，其中字源相关要能出图或漫画（失败可占位）。不做新文学域铺开和账号平台。工程上继续坚持仅 pnpm、styled-components、无硬编码内网 Ollama。
+此前 agent 曾在未与用户对话确认的情况下，用策略文档自行「澄清」并写入 BFF/四模式标杆等目标——**无效**。已用用户确认的目标批次覆盖 `proposal.md` 中错误的总目标表述。
 
-## 提问
+## 已读（背景，非本批次权威）
 
-无。范围类问题已被 preferences「自行依据 requirement + 仓库证据决定、勿阻塞提问」与已定策略关闭。实现推荐见 `proposal.md`，请用户对**整份澄清总结**确认一次即可进入 `dev-spec`。
+- 策略/计划/preferences、仓库现状（仅作背景）
+- 用户在 root chat 确认的目标原文（本批次唯一权威）
+
+## 复述（目标批次 · 用户已确认）
+
+要做的是面向儿童的**全面培养虚拟世界**：语文只是入口，不限于字词句；还要涵德智体美劳相关、情商逆商品味情绪文化趣味、思维方式、听说读写。要有开放入口、成就与收尾，背后体系在变化中夯实。不要假学真玩、程式化刷门、把 Chat 当首页主产品、枯燥无成就。机制上倾向一花一世界多维探索、AI 开放推挑战、熟练度按需。
+
+## 提问（下一轮）
+
+本批次已确认，无追加目标问题。下一轮再问**内容**或**工程**批次（一次一个，且答案会改变产物时才问）。
 
 ## 术语
 
-沿用 `.dev/glossary/GLOSSARY.md`（四模式、BFF、字词起源与发展、扩展思维、内容中台、能力画像）。本轮无冲突。
+目标批次未改术语表；若后续批次引入「虚拟世界 / 一花一世界」等正式术语，当场更新 `.dev/glossary/GLOSSARY.md`。

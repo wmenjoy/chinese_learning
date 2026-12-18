@@ -4,12 +4,12 @@ scenario: 复杂需求
 level: 复杂
 phase: 澄清
 status: 进行中
-next: 请用户确认澄清总结（proposal.md）；确认后进入 dev-spec 起草规格与设计
+next: 目标批次已用户确认；继续澄清下一内容/工程批次（一次一批）；整份清楚程度门槛未满足前不进入 dev-spec
 tasks:
   total: 0
   done: 0
 created: 2026-12-18
-updated: 2026-12-18 07:05
+updated: 2026-12-18 08:55
 priority: P0
 creator: cursor-agent
 workspace:
@@ -27,7 +27,11 @@ review:
   report: review.md
 skipped: []
 agents: []
-approvals: []
+approvals:
+  - what: 澄清确认（仅目标批次：目标/非目标·反目标/机制倾向）
+    by: 用户
+    at: 2026-12-18 08:50
+    note: 仅目标批次；内容与工程批次未确认；整份澄清未完成
 execution:
   mode: 子代理
   chosen_by: 项目默认
