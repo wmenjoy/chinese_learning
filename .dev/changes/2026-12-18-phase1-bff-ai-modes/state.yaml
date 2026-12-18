@@ -4,12 +4,12 @@ scenario: 复杂需求
 level: 复杂
 phase: 澄清
 status: 进行中
-next: 目标批次已用户确认；继续澄清下一内容/工程批次（一次一批）；整份清楚程度门槛未满足前不进入 dev-spec
+next: 目标+内容批次已用户确认；继续澄清工程批次；整份清楚程度门槛未满足前不进入 dev-spec
 tasks:
   total: 0
   done: 0
 created: 2026-12-18
-updated: 2026-12-18 08:55
+updated: 2026-12-18 08:57
 priority: P0
 creator: cursor-agent
 workspace:
@@ -31,7 +31,11 @@ approvals:
   - what: 澄清确认（仅目标批次：目标/非目标·反目标/机制倾向）
     by: 用户
     at: 2026-12-18 08:50
-    note: 仅目标批次；内容与工程批次未确认；整份澄清未完成
+    note: 仅目标批次
+  - what: 澄清确认（仅内容批次：学玩一体、角色扮演探索、孩子自汇总、系统四职责、一花一世界仍有效）
+    by: 用户
+    at: 2026-12-18 08:57
+    note: 仅内容批次；工程批次未确认；整份澄清未完成
 execution:
   mode: 子代理
   chosen_by: 项目默认
