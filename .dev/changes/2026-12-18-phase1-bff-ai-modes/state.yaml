@@ -4,12 +4,12 @@ scenario: 复杂需求
 level: 复杂
 phase: 澄清
 status: 进行中
-next: 目标+内容已确认；dev-research（精简蜂群）世界AI一手事实已收口于 research/world-ai-tech.md；带着共识底线与3个取舍继续澄清工程/体验批次；整份清楚程度门槛未满足前不进入 dev-spec
+next: 目标+内容已确认；工程/世界架构推荐方案已写入 proposal 与 store docs/world-architecture-scheme.md（账本先行+薄竖切+BFF）；待用户确认理解一致后进入 dev-spec；整份清楚程度门槛未满足前不进入实现
 tasks:
   total: 0
   done: 0
 created: 2026-12-18
-updated: 2026-12-18 09:20
+updated: 2026-12-18 12:10
 priority: P0
 creator: cursor-agent
 workspace:
